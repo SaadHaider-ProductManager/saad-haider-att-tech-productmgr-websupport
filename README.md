@@ -45,10 +45,10 @@ The product's job is to let customers solve problems and understand their servic
 
 | Goal | Target | Measurement |
 |---|---|---|
-| Improve troubleshooting effectiveness | [baseline → target] | Troubleshooting session outcomes |
-| Reduce support call volume on guarantee/outage topics | [target] | Contact-center call volume |
-| Increase self-service resolution rate | [target] | Adobe Analytics funnel |
-| Drive product-catalog-to-sales conversion | [target] | Catalog → sales-page click-through and orders |
+| Improve troubleshooting effectiveness | [76 → 35] | Troubleshooting session outcomes |
+| Reduce support call volume on guarantee/outage topics | [60%] | Contact-center call volume |
+| Increase self-service resolution rate | [65%] | Adobe Analytics funnel |
+| Drive product-catalog-to-sales conversion | [35%] | Catalog → sales-page click-through and orders |
 | Keep releases low-risk | Zero customer-impacting incidents per release | Release / incident log |
 
 ---
